@@ -1,16 +1,22 @@
 # Shiny Dhar
 
-I work on education products and data systems in India. I’m interested in how teachers use technology, how teams decide where to offer support and how to evaluate AI when a missed concern matters.
+I work on education products and data systems in India. At Masai, I worked on student feedback and placement operations. At Quest Alliance, I work on how educators use technology and how teams make decisions from the evidence it produces.
 
-## Selected work
+## Education and product analytics
 
-| Question | Evidence and decision |
-|---|---|
-| [Which student comments need a second look?](https://github.com/ShinyDhar/Masai-Feedback-NLP) | A text classifier missed 18 of 254 synthetic concerns. I would pilot suggested tags while keeping every comment in human review. |
-| [When might learners receive offers?](https://github.com/ShinyDhar/Masai-Placement-Forecasting) | Forecasting salary and time to placement for 3,766 fictional learners. A stress test shows why staffing plans need uncertainty estimates. |
-| [Does a busier group bring more people back?](https://github.com/ShinyDhar/WhatsappChatAnalysis) | A WhatsApp study separates posting volume from return participation using monthly aggregates. |
-| [How much geography is in a health dataset?](https://github.com/ShinyDhar/Spatial-Analysis-Rajasthan) | A Rajasthan reanalysis finds 244 blocks behind 45,040 village records and examines what those observations can support. |
-| [Can a price model beat local comparables?](https://github.com/ShinyDhar/DataScienceProblems) | Time-based validation, error analysis and feature attribution for Melbourne property sales. |
-| [Which operational tasks can run safely?](https://github.com/ShinyDhar/OfficeAutomation) | Google Apps Script workflows for reporting, interview feedback and calendar review with mock tests. |
+| Study | Question | Data |
+|---|---|---|
+| [Reading the comments behind NPS](https://github.com/ShinyDhar/Masai-Feedback-NLP/blob/main/Feedback.ipynb) | When a student praises the trainer but criticises the assessment, what does a sentiment classifier miss? | [Semester survey](https://github.com/ShinyDhar/Masai-Feedback-NLP/blob/main/data/semester.csv) |
+| [Planning placement support](https://github.com/ShinyDhar/Masai-Placement-Forecasting/blob/main/Forecast.ipynb) | Can a team forecast monthly demand for coaching from assessment scores? | [Dashboard counts](https://github.com/ShinyDhar/Masai-Placement-Forecasting/blob/main/dashboard.csv) · [Model inputs](https://github.com/ShinyDhar/Masai-Placement-Forecasting/blob/main/cohort.csv) |
+| [Participation at Quest Alliance](https://github.com/ShinyDhar/WhatsappChatAnalysis/blob/main/Participation.ipynb) | Why did more people contribute in a month with fewer posts? | [Contributor activity](https://github.com/ShinyDhar/WhatsappChatAnalysis/blob/main/activity.csv) |
 
-My work at Quest Alliance and Masai informs the questions here. The two Masai modelling projects use synthetic records. Their results describe simulations. The [portfolio site source](https://github.com/ShinyDhar/Portfolio) provides broader professional context.
+## Research and engineering
+
+| Study | Question | Data or tests |
+|---|---|---|
+| [Child malnutrition and air quality in Rajasthan](https://github.com/ShinyDhar/Spatial-Analysis-Rajasthan/blob/main/CAN_V3.ipynb) | How much can 45,040 village records tell us when exposure varies across just 244 coded blocks? | [Village data](https://github.com/ShinyDhar/Spatial-Analysis-Rajasthan/blob/main/villages.csv) |
+| [Melbourne housing forecasts](https://github.com/ShinyDhar/DataScienceProblems/blob/master/Melbourne%20Housing%20Prediction.ipynb) | Which expensive mistakes would a limited manual review queue catch? | [13,580 sales records](https://github.com/ShinyDhar/DataScienceProblems/blob/master/melb_data.csv) |
+| [Education operations in Google Apps Script](https://github.com/ShinyDhar/OfficeAutomation) | How can a programme team guard against duplicate reports and feedback emails? | [Workflow tests](https://github.com/ShinyDhar/OfficeAutomation/blob/main/tests/workflows.test.js) |
+
+Each study links to the data used in the analysis and explains how it was prepared. The Masai examples protect confidential learner records. I also write about [AI governance and education](https://github.com/ShinyDhar/Portfolio).
+
